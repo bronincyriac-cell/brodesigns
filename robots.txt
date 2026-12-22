@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bronincyriac-cell.github.io/brodesigns/sitemap.xml
