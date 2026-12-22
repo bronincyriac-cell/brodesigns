@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-start="key">
 <head>
 <meta charset="utf-8">
-<title>BroDesigns: Free Custom 3D Print Generators (STL)</title>
-<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-512.png">
-<meta name="description" content="Make your own 3D prints in the browser: name keychains, dual-name illusions and photo lithophanes. Preview in 3D and download the STL file free.">
-<link rel="canonical" href="https://bronincyriac-cell.github.io/brodesigns/">
+<title>Name Keychain Generator: Free STL Download | BroDesigns</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../icon-512.png">
+<meta name="description" content="Make a custom 3D printed name keychain. Type a name, pick one of nine designs, preview it in 3D and download the STL file free. No sign-up.">
+<link rel="canonical" href="https://bronincyriac-cell.github.io/brodesigns/keychain/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="BroDesigns">
-<meta property="og:title" content="BroDesigns: Free Custom 3D Print Generators (STL)"><meta property="og:description" content="Make your own 3D prints in the browser: name keychains, dual-name illusions and photo lithophanes. Preview in 3D and download the STL file free."><meta property="og:url" content="https://bronincyriac-cell.github.io/brodesigns/">
+<meta property="og:title" content="Name Keychain Generator: Free STL Download | BroDesigns"><meta property="og:description" content="Make a custom 3D printed name keychain. Type a name, pick one of nine designs, preview it in 3D and download the STL file free. No sign-up."><meta property="og:url" content="https://bronincyriac-cell.github.io/brodesigns/keychain/">
 <meta property="og:image" content="https://bronincyriac-cell.github.io/brodesigns/social.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#5b3df5"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="author" content="Bronin Cyriac">
 <script data-goatcounter="https://brodesigns.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Archivo;src:url(../archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{color-scheme:light;--fil:#5b3df5;
 --ground:color-mix(in oklab,var(--fil) 17%,#fff);--ground2:color-mix(in oklab,var(--fil) 34%,#fff);--ink:color-mix(in oklab,var(--fil) 22%,#0d0a16);--soft:color-mix(in oklab,var(--ink) 68%,#fff);--line:color-mix(in oklab,var(--ink) 14%,#fff);--bg:#fff;--pick:color-mix(in oklab,var(--fil) 12%,#fff);--glass:#ffffffb8;--on:var(--ink)}
 *{box-sizing:border-box;min-width:0}
@@ -24,9 +24,11 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 h1,h2{letter-spacing:-.035em;font-stretch:104%}h2{font-size:17px;letter-spacing:-.01em;font-weight:650;margin:0 0 12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "BroDesigns", "url": "https://bronincyriac-cell.github.io/brodesigns/", "author": {"@type": "Person", "name": "Bronin Cyriac"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free custom name keychain STL generator", "url": "https://bronincyriac-cell.github.io/brodesigns/keychain/", "description": "Make a custom 3D printed name keychain. Type a name, pick one of nine designs, preview it in 3D and download the STL file free. No sign-up.", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "author": {"@type": "Person", "name": "Bronin Cyriac"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BroDesigns", "item": "https://bronincyriac-cell.github.io/brodesigns/"}, {"@type": "ListItem", "position": 2, "name": "Free custom name keychain STL generator", "item": "https://bronincyriac-cell.github.io/brodesigns/keychain/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I print it?", "acceptedAnswer": {"@type": "Answer", "text": "Print it flat with the letters facing up. It needs no supports."}}, {"@type": "Question", "name": "Can it have two colours?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pause the print at the height shown under Colours and change the filament."}}, {"@type": "Question", "name": "What size is it?", "acceptedAnswer": {"@type": "Answer", "text": "You choose the letter height, thickness and ring hole. The finished size in millimetres shows on the preview."}}]}</script>
 </head>
-<body class="home">
+<body class="key">
 <style>
 header{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 28px;pointer-events:none;transition:color .5s}header>*{pointer-events:auto}
 .brand{line-height:0;color:inherit}.brand svg{height:36px;width:auto;display:block}
@@ -41,8 +43,8 @@ body:has(#stage.glow):not(.home) header{color:#fff}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style>
 <header>
-<a class="brand" href="./" aria-label="BroDesigns home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868.2 160" aria-hidden="true"><g transform="translate(0 0) scale(0.3125)"><rect width="512" height="512" rx="118" fill="#2B2370"/><g transform="translate(272 178) rotate(90) scale(.74)"><path d="M-111 -128 L111 0 L-111 128 L-39 0 Z" fill="#E6F5C8" stroke="#E6F5C8" stroke-width="30" stroke-linejoin="round"/></g><rect x="140" y="288" width="148" height="32" rx="16" fill="#FF6F59"/><rect x="140" y="336" width="232" height="32" rx="16" fill="#E6F5C8"/><rect x="140" y="384" width="232" height="32" rx="16" fill="#E6F5C8"/></g><path d="M246.8 124L208.8 124L208.8 34.4L245.6 34.4Q254.9 34.4 261.3 37.3Q267.7 40.3 271.0 45.5Q274.2 50.7 274.2 57.4Q274.2 64.2 271.3 68.8Q268.4 73.4 263.6 75.9L263.6 75.9Q261.3 77.2 258.8 77.8L258.8 77.8Q262.7 78.6 266.0 80.6L266.0 80.6Q270.8 83.7 273.5 88.7Q276.3 93.7 276.3 99.6L276.3 99.6Q276.3 106.7 272.8 112.2Q269.4 117.7 262.8 120.9Q256.3 124 246.8 124L246.8 124ZM226.1 84.7L226.1 109.9L244.0 109.9Q251.1 109.9 254.9 106.7Q258.8 103.5 258.8 97.5Q258.8 91.5 254.8 88.1Q250.8 84.7 243.8 84.7L243.8 84.7L226.1 84.7ZM226.1 48.2L226.1 71.8L242.8 71.8Q249.5 71.8 253.1 68.7Q256.6 65.6 256.6 60L256.6 60Q256.6 54.5 253.1 51.4Q249.5 48.2 242.6 48.2L242.6 48.2L226.1 48.2Z" fill="currentColor"/><path d="M306.1 124L288.8 124L288.8 59.5L304.2 59.5L305.9 71.4Q308.2 67.2 311.7 64.2Q315.2 61.3 319.7 59.6Q324.3 58.0 329.8 58.0L329.8 58.0L329.8 76.3L323.9 76.3Q320.1 76.3 316.8 77.2Q313.5 78.0 311.1 80.0Q308.7 82.0 307.4 85.5Q306.1 88.9 306.1 94.2L306.1 94.2L306.1 124Z" fill="currentColor"/><path d="M370.4 125.5L370.4 125.5Q361.2 125.5 353.8 121.2Q346.4 117.0 342.1 109.3Q337.9 101.7 337.9 91.9L337.9 91.9Q337.9 81.8 342.1 74.1Q346.4 66.5 353.9 62.2Q361.3 58.0 370.5 58.0L370.5 58.0Q379.8 58.0 387.2 62.2Q394.6 66.5 398.8 74.1Q403.1 81.8 403.1 91.7L403.1 91.7Q403.1 101.7 398.8 109.3Q394.6 117.0 387.1 121.2Q379.7 125.5 370.4 125.5ZM370.4 110.6L370.4 110.6Q374.7 110.6 378.1 108.5Q381.5 106.5 383.5 102.2Q385.5 98.0 385.5 91.7L385.5 91.7Q385.5 85.5 383.5 81.3Q381.5 77.2 378.1 75.0Q374.7 72.9 370.5 72.9L370.5 72.9Q366.4 72.9 362.9 75.0Q359.5 77.2 357.5 81.3Q355.5 85.5 355.5 91.7L355.5 91.7Q355.5 98.0 357.5 102.2Q359.5 106.5 362.9 108.5Q366.3 110.6 370.4 110.6Z" fill="currentColor"/><path d="M444.2 124L417.9 124L417.9 34.4L444.2 34.4Q460.0 34.4 470.1 39.8Q480.3 45.3 485.2 55.3Q490.2 65.4 490.2 79.5L490.2 79.5Q490.2 93.3 485.2 103.3Q480.3 113.2 470.1 118.6Q460.0 124 444.2 124L444.2 124ZM428.6 43.4L428.6 115.0L444.0 115.0Q457.0 115.0 464.7 110.8Q472.4 106.5 475.7 98.5Q479.0 90.5 479.0 79.5L479.0 79.5Q479.0 68.2 475.7 60.1Q472.4 52.1 464.7 47.7Q457.0 43.4 444.0 43.4L444.0 43.4L428.6 43.4Z" fill="currentColor"/><path d="M532.3 125.5L532.3 125.5Q523.2 125.5 516.2 121.3Q509.2 117.1 505.3 109.5Q501.3 101.9 501.3 91.7L501.3 91.7Q501.3 81.5 505.2 74.0Q509.1 66.4 516.2 62.2Q523.3 58.0 532.5 58.0L532.5 58.0Q542.0 58.0 548.6 62.2Q555.2 66.4 558.7 73.2Q562.2 80.1 562.2 88.3L562.2 88.3L562.2 91.0Q562.2 92.4 562.1 94.2L562.1 94.2L511.8 94.2Q512.2 101.0 514.8 105.7L514.8 105.7Q517.6 111.1 522.2 113.8Q526.9 116.4 532.3 116.4L532.3 116.4Q539.1 116.4 543.5 113.4Q547.9 110.4 549.8 105.3L549.8 105.3L560.4 105.3Q558.9 111.1 555.1 115.7Q551.2 120.3 545.5 122.9Q539.8 125.5 532.3 125.5ZM511.9 85.9L511.9 85.9L551.7 85.9Q551.4 77.0 545.9 72.0Q540.5 67.0 532.3 67.0L532.3 67.0Q526.8 67.0 522.1 69.5Q517.4 72.0 514.6 76.8L514.6 76.8Q512.4 80.6 511.9 85.9Z" fill="currentColor"/><path d="M599.7 125.5L599.7 125.5Q591.7 125.5 585.7 122.8Q579.8 120.2 576.3 115.4Q572.7 110.6 572.0 104.0L572.0 104.0L583.0 104.0Q583.6 107.4 585.7 110.2Q587.7 113.0 591.2 114.7Q594.8 116.4 599.9 116.4L599.9 116.4Q604.4 116.4 607.3 115.1Q610.2 113.8 611.7 111.5Q613.2 109.2 613.2 106.5L613.2 106.5Q613.2 102.5 611.3 100.4Q609.5 98.4 605.9 97.2Q602.3 96.0 597.2 95.1L597.2 95.1Q593.0 94.3 588.9 93.0Q584.8 91.7 581.6 89.6Q578.4 87.5 576.5 84.4Q574.7 81.4 574.7 76.9L574.7 76.9Q574.7 71.4 577.5 67.1Q580.3 62.8 585.6 60.4Q590.9 58.0 598.0 58.0L598.0 58.0Q608.3 58.0 614.7 62.9Q621.1 67.9 622.3 77.4L622.3 77.4L611.6 77.4Q611.0 72.5 607.5 69.8Q604.0 67.0 597.8 67.0L597.8 67.0Q591.8 67.0 588.7 69.5Q585.5 71.9 585.5 75.9L585.5 75.9Q585.5 78.4 587.3 80.4Q589.0 82.4 592.4 83.8Q595.8 85.2 600.8 86.1L600.8 86.1Q607.2 87.3 612.4 89.2Q617.7 91.1 620.9 94.9Q624.2 98.7 624.2 105.6L624.2 105.6Q624.2 111.6 621.2 116.1Q618.2 120.5 612.7 123.0Q607.2 125.5 599.7 125.5Z" fill="currentColor"/><path d="M650.2 124L639.4 124L639.4 59.5L650.2 59.5L650.2 124ZM644.8 45.8L644.8 45.8Q641.6 45.8 639.5 43.7Q637.4 41.6 637.4 38.4L637.4 38.4Q637.4 35.2 639.5 33.2Q641.6 31.2 644.8 31.2L644.8 31.2Q647.9 31.2 650.0 33.2Q652.2 35.2 652.2 38.4L652.2 38.4Q652.2 41.6 650.0 43.7Q647.9 45.8 644.8 45.8Z" fill="currentColor"/><path d="M693.3 153.7L693.3 153.7Q684.6 153.7 677.9 151.5Q671.2 149.2 667.5 144.6Q663.7 140 663.7 133.2L663.7 133.2Q663.7 130.3 665.0 126.9Q666.2 123.6 669.2 120.4L669.2 120.4Q670.7 118.8 672.8 117.3L672.8 117.3Q670.3 116.3 668.5 115.0L668.5 115.0Q666.2 113.5 664.4 111.8L664.4 111.8L664.4 108.9L675.4 98.0Q672.6 95.6 670.8 92.4L670.8 92.4Q667.8 87.3 667.8 80.9Q667.8 74.5 670.8 69.3Q673.9 64.2 679.5 61.1Q685.1 58.0 693.2 58.0L693.2 58.0Q698.8 58.0 703.3 59.5L703.3 59.5L726.8 59.5L726.8 67.6L714.7 68.1Q715.1 68.7 715.5 69.3L715.5 69.3Q718.4 74.5 718.4 80.9Q718.4 87.3 715.5 92.4Q712.5 97.6 706.9 100.7Q701.2 103.8 693.2 103.8L693.2 103.8Q687.8 103.8 683.5 102.4L683.5 102.4L676.8 108.3Q677.3 108.6 677.7 108.9L677.7 108.9Q679.0 109.8 681.2 110.4Q683.3 111.1 687.2 111.6Q691.1 112.1 697.5 112.6L697.5 112.6Q706.4 113.2 711.7 115.7Q717.0 118.1 719.4 122.2Q721.7 126.3 721.7 131.9L721.7 131.9Q721.7 137.4 718.7 142.4Q715.7 147.3 709.4 150.5Q703.2 153.7 693.3 153.7ZM682.9 120.0L682.9 120.0Q678.0 122.5 676.3 125.4L676.3 125.4Q674.2 129.1 674.2 132.2L674.2 132.2Q674.2 136.4 676.7 139.2Q679.1 142.0 683.5 143.5Q687.8 144.9 693.3 144.9Q698.8 144.9 702.8 143.3Q706.8 141.8 708.9 139.0Q711.1 136.2 711.1 132.3L711.1 132.3Q711.1 127.8 707.8 124.8Q704.4 121.8 695.1 121.3L695.1 121.3Q687.9 120.8 682.9 120.0ZM693.2 94.9L693.2 94.9Q700.1 94.9 704.1 91.4Q708.0 87.8 708.0 80.9L708.0 80.9Q708.0 74.1 704.1 70.5Q700.1 66.9 693.2 66.9L693.2 66.9Q686.4 66.9 682.2 70.5Q678.1 74.1 678.1 80.9L678.1 80.9Q678.1 87.8 682.2 91.4Q686.3 94.9 693.2 94.9Z" fill="currentColor"/><path d="M748.7 124L738.0 124L738.0 59.5L747.7 59.5L748.2 70.8Q751.3 64.7 757.0 61.3Q762.7 58.0 770.0 58.0L770.0 58.0Q777.5 58.0 783.0 61.0Q788.5 64.0 791.6 70.0Q794.7 76.1 794.7 85.5L794.7 85.5L794.7 124L783.9 124L783.9 86.6Q783.9 76.9 779.6 72.0Q775.4 67.2 767.6 67.2L767.6 67.2Q762.2 67.2 758.0 69.8Q753.7 72.4 751.2 77.3Q748.7 82.3 748.7 89.6L748.7 89.6L748.7 124Z" fill="currentColor"/><path d="M834.5 125.5L834.5 125.5Q826.4 125.5 820.5 122.8Q814.5 120.2 811.0 115.4Q807.5 110.6 806.7 104.0L806.7 104.0L817.7 104.0Q818.4 107.4 820.4 110.2Q822.5 113.0 826.0 114.7Q829.5 116.4 834.6 116.4L834.6 116.4Q839.1 116.4 842.0 115.1Q845.0 113.8 846.5 111.5Q847.9 109.2 847.9 106.5L847.9 106.5Q847.9 102.5 846.1 100.4Q844.2 98.4 840.6 97.2Q837.1 96.0 831.9 95.1L831.9 95.1Q827.7 94.3 823.6 93.0Q819.5 91.7 816.3 89.6Q813.1 87.5 811.3 84.4Q809.4 81.4 809.4 76.9L809.4 76.9Q809.4 71.4 812.2 67.1Q815.0 62.8 820.4 60.4Q825.7 58.0 832.7 58.0L832.7 58.0Q843.1 58.0 849.5 62.9Q855.9 67.9 857.0 77.4L857.0 77.4L846.4 77.4Q845.8 72.5 842.2 69.8Q838.7 67.0 832.6 67.0L832.6 67.0Q826.6 67.0 823.4 69.5Q820.3 71.9 820.3 75.9L820.3 75.9Q820.3 78.4 822.0 80.4Q823.7 82.4 827.1 83.8Q830.5 85.2 835.5 86.1L835.5 86.1Q841.9 87.3 847.2 89.2Q852.4 91.1 855.7 94.9Q858.9 98.7 858.9 105.6L858.9 105.6Q858.9 111.6 855.9 116.1Q852.9 120.5 847.4 123.0Q841.9 125.5 834.5 125.5Z" fill="currentColor"/></svg></a>
-<nav aria-label="Product"><a href="keychain/">Keychain</a><a href="dual-name-illusion/">Dual name</a><a href="lithophane/">Lithophane</a></nav>
+<a class="brand" href="../" aria-label="BroDesigns home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868.2 160" aria-hidden="true"><g transform="translate(0 0) scale(0.3125)"><rect width="512" height="512" rx="118" fill="#2B2370"/><g transform="translate(272 178) rotate(90) scale(.74)"><path d="M-111 -128 L111 0 L-111 128 L-39 0 Z" fill="#E6F5C8" stroke="#E6F5C8" stroke-width="30" stroke-linejoin="round"/></g><rect x="140" y="288" width="148" height="32" rx="16" fill="#FF6F59"/><rect x="140" y="336" width="232" height="32" rx="16" fill="#E6F5C8"/><rect x="140" y="384" width="232" height="32" rx="16" fill="#E6F5C8"/></g><path d="M246.8 124L208.8 124L208.8 34.4L245.6 34.4Q254.9 34.4 261.3 37.3Q267.7 40.3 271.0 45.5Q274.2 50.7 274.2 57.4Q274.2 64.2 271.3 68.8Q268.4 73.4 263.6 75.9L263.6 75.9Q261.3 77.2 258.8 77.8L258.8 77.8Q262.7 78.6 266.0 80.6L266.0 80.6Q270.8 83.7 273.5 88.7Q276.3 93.7 276.3 99.6L276.3 99.6Q276.3 106.7 272.8 112.2Q269.4 117.7 262.8 120.9Q256.3 124 246.8 124L246.8 124ZM226.1 84.7L226.1 109.9L244.0 109.9Q251.1 109.9 254.9 106.7Q258.8 103.5 258.8 97.5Q258.8 91.5 254.8 88.1Q250.8 84.7 243.8 84.7L243.8 84.7L226.1 84.7ZM226.1 48.2L226.1 71.8L242.8 71.8Q249.5 71.8 253.1 68.7Q256.6 65.6 256.6 60L256.6 60Q256.6 54.5 253.1 51.4Q249.5 48.2 242.6 48.2L242.6 48.2L226.1 48.2Z" fill="currentColor"/><path d="M306.1 124L288.8 124L288.8 59.5L304.2 59.5L305.9 71.4Q308.2 67.2 311.7 64.2Q315.2 61.3 319.7 59.6Q324.3 58.0 329.8 58.0L329.8 58.0L329.8 76.3L323.9 76.3Q320.1 76.3 316.8 77.2Q313.5 78.0 311.1 80.0Q308.7 82.0 307.4 85.5Q306.1 88.9 306.1 94.2L306.1 94.2L306.1 124Z" fill="currentColor"/><path d="M370.4 125.5L370.4 125.5Q361.2 125.5 353.8 121.2Q346.4 117.0 342.1 109.3Q337.9 101.7 337.9 91.9L337.9 91.9Q337.9 81.8 342.1 74.1Q346.4 66.5 353.9 62.2Q361.3 58.0 370.5 58.0L370.5 58.0Q379.8 58.0 387.2 62.2Q394.6 66.5 398.8 74.1Q403.1 81.8 403.1 91.7L403.1 91.7Q403.1 101.7 398.8 109.3Q394.6 117.0 387.1 121.2Q379.7 125.5 370.4 125.5ZM370.4 110.6L370.4 110.6Q374.7 110.6 378.1 108.5Q381.5 106.5 383.5 102.2Q385.5 98.0 385.5 91.7L385.5 91.7Q385.5 85.5 383.5 81.3Q381.5 77.2 378.1 75.0Q374.7 72.9 370.5 72.9L370.5 72.9Q366.4 72.9 362.9 75.0Q359.5 77.2 357.5 81.3Q355.5 85.5 355.5 91.7L355.5 91.7Q355.5 98.0 357.5 102.2Q359.5 106.5 362.9 108.5Q366.3 110.6 370.4 110.6Z" fill="currentColor"/><path d="M444.2 124L417.9 124L417.9 34.4L444.2 34.4Q460.0 34.4 470.1 39.8Q480.3 45.3 485.2 55.3Q490.2 65.4 490.2 79.5L490.2 79.5Q490.2 93.3 485.2 103.3Q480.3 113.2 470.1 118.6Q460.0 124 444.2 124L444.2 124ZM428.6 43.4L428.6 115.0L444.0 115.0Q457.0 115.0 464.7 110.8Q472.4 106.5 475.7 98.5Q479.0 90.5 479.0 79.5L479.0 79.5Q479.0 68.2 475.7 60.1Q472.4 52.1 464.7 47.7Q457.0 43.4 444.0 43.4L444.0 43.4L428.6 43.4Z" fill="currentColor"/><path d="M532.3 125.5L532.3 125.5Q523.2 125.5 516.2 121.3Q509.2 117.1 505.3 109.5Q501.3 101.9 501.3 91.7L501.3 91.7Q501.3 81.5 505.2 74.0Q509.1 66.4 516.2 62.2Q523.3 58.0 532.5 58.0L532.5 58.0Q542.0 58.0 548.6 62.2Q555.2 66.4 558.7 73.2Q562.2 80.1 562.2 88.3L562.2 88.3L562.2 91.0Q562.2 92.4 562.1 94.2L562.1 94.2L511.8 94.2Q512.2 101.0 514.8 105.7L514.8 105.7Q517.6 111.1 522.2 113.8Q526.9 116.4 532.3 116.4L532.3 116.4Q539.1 116.4 543.5 113.4Q547.9 110.4 549.8 105.3L549.8 105.3L560.4 105.3Q558.9 111.1 555.1 115.7Q551.2 120.3 545.5 122.9Q539.8 125.5 532.3 125.5ZM511.9 85.9L511.9 85.9L551.7 85.9Q551.4 77.0 545.9 72.0Q540.5 67.0 532.3 67.0L532.3 67.0Q526.8 67.0 522.1 69.5Q517.4 72.0 514.6 76.8L514.6 76.8Q512.4 80.6 511.9 85.9Z" fill="currentColor"/><path d="M599.7 125.5L599.7 125.5Q591.7 125.5 585.7 122.8Q579.8 120.2 576.3 115.4Q572.7 110.6 572.0 104.0L572.0 104.0L583.0 104.0Q583.6 107.4 585.7 110.2Q587.7 113.0 591.2 114.7Q594.8 116.4 599.9 116.4L599.9 116.4Q604.4 116.4 607.3 115.1Q610.2 113.8 611.7 111.5Q613.2 109.2 613.2 106.5L613.2 106.5Q613.2 102.5 611.3 100.4Q609.5 98.4 605.9 97.2Q602.3 96.0 597.2 95.1L597.2 95.1Q593.0 94.3 588.9 93.0Q584.8 91.7 581.6 89.6Q578.4 87.5 576.5 84.4Q574.7 81.4 574.7 76.9L574.7 76.9Q574.7 71.4 577.5 67.1Q580.3 62.8 585.6 60.4Q590.9 58.0 598.0 58.0L598.0 58.0Q608.3 58.0 614.7 62.9Q621.1 67.9 622.3 77.4L622.3 77.4L611.6 77.4Q611.0 72.5 607.5 69.8Q604.0 67.0 597.8 67.0L597.8 67.0Q591.8 67.0 588.7 69.5Q585.5 71.9 585.5 75.9L585.5 75.9Q585.5 78.4 587.3 80.4Q589.0 82.4 592.4 83.8Q595.8 85.2 600.8 86.1L600.8 86.1Q607.2 87.3 612.4 89.2Q617.7 91.1 620.9 94.9Q624.2 98.7 624.2 105.6L624.2 105.6Q624.2 111.6 621.2 116.1Q618.2 120.5 612.7 123.0Q607.2 125.5 599.7 125.5Z" fill="currentColor"/><path d="M650.2 124L639.4 124L639.4 59.5L650.2 59.5L650.2 124ZM644.8 45.8L644.8 45.8Q641.6 45.8 639.5 43.7Q637.4 41.6 637.4 38.4L637.4 38.4Q637.4 35.2 639.5 33.2Q641.6 31.2 644.8 31.2L644.8 31.2Q647.9 31.2 650.0 33.2Q652.2 35.2 652.2 38.4L652.2 38.4Q652.2 41.6 650.0 43.7Q647.9 45.8 644.8 45.8Z" fill="currentColor"/><path d="M693.3 153.7L693.3 153.7Q684.6 153.7 677.9 151.5Q671.2 149.2 667.5 144.6Q663.7 140 663.7 133.2L663.7 133.2Q663.7 130.3 665.0 126.9Q666.2 123.6 669.2 120.4L669.2 120.4Q670.7 118.8 672.8 117.3L672.8 117.3Q670.3 116.3 668.5 115.0L668.5 115.0Q666.2 113.5 664.4 111.8L664.4 111.8L664.4 108.9L675.4 98.0Q672.6 95.6 670.8 92.4L670.8 92.4Q667.8 87.3 667.8 80.9Q667.8 74.5 670.8 69.3Q673.9 64.2 679.5 61.1Q685.1 58.0 693.2 58.0L693.2 58.0Q698.8 58.0 703.3 59.5L703.3 59.5L726.8 59.5L726.8 67.6L714.7 68.1Q715.1 68.7 715.5 69.3L715.5 69.3Q718.4 74.5 718.4 80.9Q718.4 87.3 715.5 92.4Q712.5 97.6 706.9 100.7Q701.2 103.8 693.2 103.8L693.2 103.8Q687.8 103.8 683.5 102.4L683.5 102.4L676.8 108.3Q677.3 108.6 677.7 108.9L677.7 108.9Q679.0 109.8 681.2 110.4Q683.3 111.1 687.2 111.6Q691.1 112.1 697.5 112.6L697.5 112.6Q706.4 113.2 711.7 115.7Q717.0 118.1 719.4 122.2Q721.7 126.3 721.7 131.9L721.7 131.9Q721.7 137.4 718.7 142.4Q715.7 147.3 709.4 150.5Q703.2 153.7 693.3 153.7ZM682.9 120.0L682.9 120.0Q678.0 122.5 676.3 125.4L676.3 125.4Q674.2 129.1 674.2 132.2L674.2 132.2Q674.2 136.4 676.7 139.2Q679.1 142.0 683.5 143.5Q687.8 144.9 693.3 144.9Q698.8 144.9 702.8 143.3Q706.8 141.8 708.9 139.0Q711.1 136.2 711.1 132.3L711.1 132.3Q711.1 127.8 707.8 124.8Q704.4 121.8 695.1 121.3L695.1 121.3Q687.9 120.8 682.9 120.0ZM693.2 94.9L693.2 94.9Q700.1 94.9 704.1 91.4Q708.0 87.8 708.0 80.9L708.0 80.9Q708.0 74.1 704.1 70.5Q700.1 66.9 693.2 66.9L693.2 66.9Q686.4 66.9 682.2 70.5Q678.1 74.1 678.1 80.9L678.1 80.9Q678.1 87.8 682.2 91.4Q686.3 94.9 693.2 94.9Z" fill="currentColor"/><path d="M748.7 124L738.0 124L738.0 59.5L747.7 59.5L748.2 70.8Q751.3 64.7 757.0 61.3Q762.7 58.0 770.0 58.0L770.0 58.0Q777.5 58.0 783.0 61.0Q788.5 64.0 791.6 70.0Q794.7 76.1 794.7 85.5L794.7 85.5L794.7 124L783.9 124L783.9 86.6Q783.9 76.9 779.6 72.0Q775.4 67.2 767.6 67.2L767.6 67.2Q762.2 67.2 758.0 69.8Q753.7 72.4 751.2 77.3Q748.7 82.3 748.7 89.6L748.7 89.6L748.7 124Z" fill="currentColor"/><path d="M834.5 125.5L834.5 125.5Q826.4 125.5 820.5 122.8Q814.5 120.2 811.0 115.4Q807.5 110.6 806.7 104.0L806.7 104.0L817.7 104.0Q818.4 107.4 820.4 110.2Q822.5 113.0 826.0 114.7Q829.5 116.4 834.6 116.4L834.6 116.4Q839.1 116.4 842.0 115.1Q845.0 113.8 846.5 111.5Q847.9 109.2 847.9 106.5L847.9 106.5Q847.9 102.5 846.1 100.4Q844.2 98.4 840.6 97.2Q837.1 96.0 831.9 95.1L831.9 95.1Q827.7 94.3 823.6 93.0Q819.5 91.7 816.3 89.6Q813.1 87.5 811.3 84.4Q809.4 81.4 809.4 76.9L809.4 76.9Q809.4 71.4 812.2 67.1Q815.0 62.8 820.4 60.4Q825.7 58.0 832.7 58.0L832.7 58.0Q843.1 58.0 849.5 62.9Q855.9 67.9 857.0 77.4L857.0 77.4L846.4 77.4Q845.8 72.5 842.2 69.8Q838.7 67.0 832.6 67.0L832.6 67.0Q826.6 67.0 823.4 69.5Q820.3 71.9 820.3 75.9L820.3 75.9Q820.3 78.4 822.0 80.4Q823.7 82.4 827.1 83.8Q830.5 85.2 835.5 86.1L835.5 86.1Q841.9 87.3 847.2 89.2Q852.4 91.1 855.7 94.9Q858.9 98.7 858.9 105.6L858.9 105.6Q858.9 111.6 855.9 116.1Q852.9 120.5 847.4 123.0Q841.9 125.5 834.5 125.5Z" fill="currentColor"/></svg></a>
+<nav aria-label="Product"><a href="../keychain/" aria-current=page>Keychain</a><a href="../dual-name-illusion/">Dual name</a><a href="../lithophane/">Lithophane</a></nav>
 </header>
 <style>
 main{position:relative}
@@ -57,55 +59,431 @@ main{position:relative}
 @media(max-width:1080px){#cam{left:auto;right:478px;translate:none}#dims{bottom:92px}}
 @media(max-width:860px){#stage{position:sticky;top:0;height:54dvh;min-height:340px;z-index:2}#seen{left:16px;top:122px;font-size:14px}#seen b{font-size:26px}#dims{left:16px;bottom:44px;font-size:13px}#dims b{font-size:17px}#cam{right:12px;bottom:40px}#cam button{padding:0 12px;font-size:14px}.dual #dims{left:auto;right:16px;top:122px;bottom:auto;text-align:right}#view svg{padding:25% 12%}}
 </style>
-<style>
-#hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:radial-gradient(70% 62% at 50% 56%,color-mix(in oklab,var(--ground) 30%,#fff),var(--ground) 62%,var(--ground2))}
-#hero h1{position:absolute;z-index:1;left:20px;right:20px;top:clamp(104px,15vh,150px);margin:auto;text-align:center;font-size:clamp(38px,6.2vw,92px);line-height:.98;font-weight:650;max-width:15ch;text-wrap:balance;pointer-events:none}
-#heroView{position:absolute;inset:0;cursor:grab;touch-action:pan-y}#heroView:active{cursor:grabbing}#heroView canvas{position:absolute;inset:0;width:100%;height:100%}#heroView.plain{display:grid;place-items:center;font-size:18vw;font-weight:700;color:var(--fil)}
-#hgo{position:absolute;z-index:2;left:50%;bottom:clamp(20px,4vh,40px);translate:-50%;width:min(720px,calc(100% - 32px));display:flex;flex-wrap:wrap;gap:8px;padding:10px;border-radius:30px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 18px 50px -18px color-mix(in oklab,var(--fil) 45%,#0000)}
-#hgo label{flex:1 1 200px}#hname{display:block;width:100%;height:56px;padding:0 18px;border:0;border-radius:20px;background:#fff;font-size:21px;font-weight:600;letter-spacing:-.02em}
-#chips{display:flex;align-items:center;gap:0;padding:0 2px}#chips button{width:40px;height:44px;border:0;background:none;padding:6px}#chips i{display:block;width:28px;height:28px;border-radius:50%;background:var(--c);transition:scale .2s,box-shadow .2s}#chips button:hover i{scale:1.1}#chips [aria-pressed=true] i{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink)}
-.go{flex:none;min-height:56px;padding:0 26px;border:0;border-radius:20px;background:var(--ink);color:#fff;font-weight:600;font-size:17px;transition:scale .15s}.go:active{scale:.97}
-#hmsg{flex-basis:100%;margin:0 12px 6px;font-size:15px}#hmsg:empty{display:none}
-@media(max-width:700px){#hero h1{top:136px}#hgo{border-radius:26px}#hgo label{flex-basis:100%}#chips{flex:1 1 100%;justify-content:space-between}.go{flex:1 1 100%}}
-</style>
-<div id="home">
-<section id="hero"><h1>Put your name on something real</h1><div id="heroView" role="img" aria-label="Your name being 3D printed, layer by layer"></div>
-<form id="hgo"><label for="hname"><span class="vh">Type a name and watch it print</span><input id="hname" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Type a name"></label><div id="chips" role="group" aria-label="Filament colour"></div><button type="submit" class="go">Make a keychain</button><p id="hmsg" aria-live="polite"></p></form></section>
-<style>
-#home h2{font-size:clamp(30px,4.2vw,60px);line-height:1;font-weight:650;letter-spacing:-.04em;margin:0}
-#products{display:grid;grid-template-columns:7fr 5fr;gap:14px;padding:14px}
-#products a{position:relative;display:block;height:clamp(440px,52vw,660px);border-radius:36px;overflow:hidden;text-decoration:none;color:var(--ink);background:radial-gradient(80% 70% at 50% 62%,#fff,color-mix(in oklab,var(--fil) 12%,#fff))}
-#products a:nth-child(2){background:radial-gradient(80% 70% at 50% 62%,color-mix(in oklab,var(--fil) 14%,#fff),color-mix(in oklab,var(--fil) 46%,#fff))}
-#products a:nth-child(3){grid-column:1/-1;height:clamp(480px,50vw,680px);color:#fff;background:radial-gradient(46% 66% at 66% 52%,#4a362b,#1b151d 66%,#110d16)}
-#products a>div{position:absolute;z-index:1;left:clamp(22px,3vw,40px);top:clamp(22px,3vw,40px);max-width:min(30ch,80%)}#products a:nth-child(3)>div{max-width:min(34ch,80%)}
-#products p{font-size:17px;margin:14px 0 0}#products u{position:absolute;z-index:1;left:clamp(22px,3vw,40px);bottom:clamp(22px,3vw,40px);display:flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;transition:scale .2s}#products a:hover u{scale:1.05}#products a:nth-child(3) u{background:#fff;color:#17131c}
-#products canvas{position:absolute;inset:0;width:100%;height:100%}
-#nine{padding:clamp(48px,8vw,110px) 0 clamp(32px,5vw,64px)}#nine h2{padding:0 28px 26px}
-#strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 28px 20px;scroll-padding:28px;scrollbar-width:thin}
-#strip a{flex:none;width:min(72vw,300px);scroll-snap-align:start;border-radius:28px;padding:20px 22px;color:var(--ink);text-decoration:none;background:#fff;transition:translate .25s}#strip a:hover{translate:0 -6px}
-#strip span{display:grid;place-items:center;height:190px}#strip svg{width:100%;height:150px;transition:scale .35s}#strip a:hover svg{scale:1.06}#strip b{display:block;font-weight:600}
-@media(max-width:700px){#products{grid-template-columns:minmax(0,1fr);padding:10px;gap:10px}#products a,#products a:nth-child(3){height:470px;border-radius:30px}#nine h2{padding-inline:20px}#strip{padding-inline:16px;scroll-padding:16px}}
-</style>
-<section id="products">
-<a href="keychain/"><div><h2>Name keychain</h2><p>Pick a design, set the size, print it flat in one go.</p></div><u>Make a keychain</u><canvas data-item="key" role="img" aria-label="A 3D printed name keychain"></canvas></a>
-<a href="dual-name-illusion/"><div><h2><span style="white-space:nowrap">Dual-name</span> illusion</h2><p>Two names in one print. Scroll to see it change.</p></div><u>Combine two names</u><canvas data-item="dual" role="img" aria-label="Blocks that show one name from each side"></canvas></a>
-<a href="lithophane/"><div><h2>Lithophane</h2><p>A photo that hides in white plastic until you switch on the light. Add a frame or a light box to match.</p></div><u>Use your photo</u><canvas data-item="litho" role="img" aria-label="A framed, glowing picture of mountains and a lake"></canvas></a>
+<main>
+<section id="stage" aria-label="Preview">
+  <div id="view"></div>
+  <p id="seen"></p>
+  <p id="dims" aria-live="polite">Loading the 3D preview</p>
+  <div id="cam"><button type="button" data-v="top" class="k">Top</button><button type="button" data-v="tilt" class="k">Angle</button><button type="button" data-v="back" class="k">Back</button><button type="button" data-v="left" class="d">Left</button><button type="button" data-v="front" class="d">Front</button><button type="button" data-v="right" class="d">Right</button><button type="button" data-v="swing" class="d">Swing</button><button type="button" data-v="on" class="l">Light on</button><button type="button" data-v="off" class="l">Light off</button><button type="button" data-v="rear" class="l">Back</button></div>
 </section>
-<section id="nine"><h2>Nine keychain designs</h2><div id="strip"></div></section>
+<style>
+.home :is(main,#about){display:none!important}body:not(.home) #home{display:none}.key :is(.d,.l):not(.k),.dual :is(.k,.l):not(.d),.litho :is(.k,.d):not(.l){display:none!important}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.6em;align-items:center;gap:10px;min-height:44px}
+.row output{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+#panel{position:absolute;z-index:3;right:20px;top:20px;bottom:20px;width:440px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:26px 24px 0;border-radius:32px;background:#fff;box-shadow:0 24px 70px -30px color-mix(in oklab,var(--ink) 60%,#0000)}
+#panel>div{margin-bottom:30px}
+label[for=name],.two label{display:block;font-weight:650;margin-bottom:8px}
+#name,#a,#b{width:100%;height:60px;padding:0 18px;font-size:23px;font-weight:600;letter-spacing:-.02em;background:#fff;border:1px solid var(--line);border-radius:18px;transition:border-color .2s}#name:focus,#a:focus,#b:focus{border-color:var(--ink);outline:3px solid var(--pick);outline-offset:0}
+.msg{margin:8px 0 0;color:var(--soft);font-size:15px}.msg.bad{color:#b3261e;font-weight:600}
+#swapn,#reset{background:none;border:0;padding:0;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.tick{display:flex;align-items:center;gap:10px;min-height:44px}.tick input{width:22px;height:22px;accent-color:var(--ink);margin:0}
+#drop{border:1.5px dashed color-mix(in oklab,var(--ink) 30%,#fff);border-radius:24px;padding:22px 16px;text-align:center;background:var(--pick)}#drop.over{border-color:var(--ink)}#photo{position:absolute;width:1px;height:1px;opacity:0}#pick{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer}#drop:focus-within #pick{outline:2px solid var(--ink);outline-offset:3px}
+.opts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding:4px;border-radius:18px;background:color-mix(in oklab,var(--ink) 7%,#fff);margin-bottom:8px}.opts button{border:0;border-radius:14px;background:none;min-height:46px;padding:4px 8px;font-size:15px;font-weight:600;line-height:1.2;transition:background .2s}.opts [aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #0000001f}
+.two button{min-height:48px;border:1px solid var(--line);border-radius:18px;background:#fff;font-weight:600}#more{margin-top:8px}#more[hidden],#frameOpts[hidden]{display:none}
+#designs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#designs button{border:0;border-radius:20px;padding:6px 4px 10px;font-size:14px;font-weight:600;background:none;transition:background .2s}#designs svg{display:block;width:100%;height:74px;margin-bottom:6px;padding:10px 8px}#designs button:hover{background:var(--pick)}#designs [aria-pressed=true]{background:var(--pick);box-shadow:inset 0 0 0 2px var(--ink)}
+#fonts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#fonts button{border:0;border-radius:16px;height:54px;font-size:18px;padding:0 2px;white-space:nowrap;background:color-mix(in oklab,var(--ink) 5%,#fff)}#fonts button:hover{background:var(--pick)}#fonts [aria-pressed=true]{background:var(--pick);box-shadow:inset 0 0 0 2px var(--ink)}
+.sw{display:flex;flex-wrap:wrap;align-items:center;margin-bottom:6px}.sw>span{width:66px}.sw button{width:29px;height:44px;border:0;background:none;padding:3px}.sw i{display:block;width:23px;height:23px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #0002;transition:scale .2s}.sw button:hover i{scale:1.15}.sw [aria-pressed=true] i{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
+input[type=range]{width:100%;height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none}input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:9px;background:color-mix(in oklab,var(--ink) 14%,#fff)}input[type=range]::-moz-range-track{height:6px;border-radius:9px;background:color-mix(in oklab,var(--ink) 14%,#fff)}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:var(--ink);border:5px solid #fff;box-shadow:0 1px 6px #0005}input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--ink);border:5px solid #fff;box-shadow:0 1px 6px #0005}
+#bar{position:sticky;bottom:0;margin:0 -24px!important;padding:14px 24px 20px;background:linear-gradient(#fff0,#fff 22%);z-index:1}
+#get{width:100%;min-height:58px;border:0;border-radius:20px;background:var(--ink);color:#fff;font-size:18px;font-weight:600;transition:scale .15s}#get:active{scale:.98}#get:disabled{background:var(--line);color:var(--soft);cursor:default}
+#said{margin:10px 0 0;font-size:15px}#said:empty{display:none}
+@media(max-width:860px){#panel{position:relative;right:auto;top:auto;bottom:auto;width:auto;overflow:visible;margin-top:-28px;padding:26px 16px 0;border-radius:30px 30px 0 0;background:#fff;z-index:3}#bar{margin:0 -16px!important;padding:14px 16px max(16px,env(safe-area-inset-bottom))}.sw button{width:36px}}
+</style>
+<section id="panel">
+  <div class="d"><div class="two"><div><label for="a">Seen from the left</label><input id="a" maxlength="10" autocomplete="off" spellcheck="false" aria-describedby="msg2"></div><div><label for="b">Seen from the right</label><input id="b" maxlength="10" autocomplete="off" spellcheck="false" aria-describedby="msg2"></div></div><p id="msg2" class="msg" aria-live="polite"></p><button type="button" id="swapn">Swap the names</button></div>
+  <div class="l"><h2>Photo</h2><div id="drop"><label for="photo" id="pick">Choose a photo</label><input type="file" id="photo" accept="image/*"><p id="msg3" class="msg" aria-live="polite"></p></div></div>
+  <div class="l"><h2>Shape</h2><div class="opts" id="shape"><button type="button" data-o="curved">Curved, stands by itself</button><button type="button" data-o="flat">Flat, for a frame</button></div></div>
+  <div class="l"><h2>Frame</h2><div class="opts three" id="frame"><button type="button" data-o="none">No frame</button><button type="button" data-o="open">Open frame</button><button type="button" data-o="box">Light box</button></div>
+    <p class="msg" id="frameMsg"></p>
+    <div id="frameOpts"><div class="sw" id="cf" style="margin-top:8px"><span>Colour</span></div>
+    <div class="row"><label for="fwidth">Frame width</label><input type="range" id="fwidth" min="5" max="20" step="0.5"><output id="fwidthO"></output></div>
+    <div class="row"><label for="fdepth">Depth</label><input type="range" id="fdepth" min="14" max="60" step="1"><output id="fdepthO"></output></div></div></div>
+  <div class="l"><h2>Crop</h2><div class="opts four" id="crop"><button type="button" data-o="photo">Photo</button><button type="button" data-o="wide">4:3</button><button type="button" data-o="tall">3:4</button><button type="button" data-o="square">Square</button></div>
+    <div class="row"><label for="zoom">Zoom</label><input type="range" id="zoom" min="1" max="4" step="0.05"><output id="zoomO"></output></div>
+    <div class="row"><label for="panX">Move sideways</label><input type="range" id="panX" min="-100" max="100" step="2"><output id="panXO"></output></div>
+    <div class="row"><label for="panY">Move up or down</label><input type="range" id="panY" min="-100" max="100" step="2"><output id="panYO"></output></div></div>
+  <div class="l"><h2>Picture</h2>
+    <div class="row"><label for="bright">Brightness</label><input type="range" id="bright" min="-60" max="60" step="2"><output id="brightO"></output></div>
+    <div class="row"><label for="contrast">Contrast</label><input type="range" id="contrast" min="-50" max="100" step="5"><output id="contrastO"></output></div>
+    <label class="tick"><input type="checkbox" id="invert">Swap light and dark</label></div>
+  <div class="k"><label for="name">Name</label><input id="name" maxlength="16" autocomplete="off" spellcheck="false" aria-describedby="msg"><p id="msg" class="msg" aria-live="polite"></p></div>
+  <div class="k"><h2>Design</h2><div id="designs"></div></div>
+  <div class="k d"><h2>Lettering</h2><div id="fonts"></div></div>
+  <div class="k d"><h2>Colours</h2><div class="sw" id="c0"><span>Base</span></div><div class="sw" id="c1"><span>Letters</span></div><p id="swap" style="margin:0;color:var(--soft);font-size:15px"></p></div>
+  <div><h2>Size</h2>
+    <div class="row"><label for="size" id="sizeL"></label><input type="range" id="size" step="1"><output id="sizeO"></output></div>
+    <div class="row k d"><label for="base">Base thickness</label><input type="range" id="base" step="0.2"><output id="baseO"></output></div>
+    <div class="row k"><label for="raise" id="raiseL"></label><input type="range" id="raise" min="0.6" max="3" step="0.2"><output id="raiseO"></output></div>
+    <label class="tick d"><input type="checkbox" id="ring">Add a key ring hole (12 to 15 mm letters suit a keychain)</label>
+    <div class="row k d" id="holeR"><label for="hole">Ring hole</label><input type="range" id="hole" min="3" max="7" step="0.5"><output id="holeO"></output></div>
+    <div class="row l"><label for="thin">Thinnest</label><input type="range" id="thin" min="0.4" max="1.6" step="0.1"><output id="thinO"></output></div>
+    <div class="row l"><label for="thick">Thickest</label><input type="range" id="thick" min="2" max="5" step="0.1"><output id="thickO"></output></div>
+    <div class="row l"><label for="border">Border</label><input type="range" id="border" min="0" max="8" step="0.5"><output id="borderO"></output></div>
+    <div class="opts l" id="detail" style="margin-top:8px"><button type="button" data-o="0.4">Standard detail</button><button type="button" data-o="0.25">Fine detail</button></div>
+    <button type="button" id="reset">Reset sizes</button>
+  </div>
+  <div id="bar"><button type="button" id="get" disabled>Download STL</button><div class="two" id="more" hidden><button type="button" id="getF">Frame STL</button><button type="button" id="getB">Back STL</button></div><p id="said" role="status"></p></div>
+</section>
+</main>
+<style>
+footer{padding:28px;font-size:15px;line-height:1.8}footer a{color:inherit;font-weight:600;text-underline-offset:3px}
+</style>
+<style>
+#about{padding:clamp(48px,8vw,110px) 28px;background:#fff}#about section{max-width:1180px;margin:auto}
+#about :is(h1,h2){font-size:clamp(30px,4.2vw,56px);line-height:1;font-weight:650;letter-spacing:-.04em;margin:0 0 16px;max-width:18ch;text-wrap:balance}#about p{max-width:62ch;margin:0 0 36px;font-size:18px}
+#about dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px 36px;margin:0}#about dt{font-weight:650}#about dd{margin:4px 0 0;color:var(--soft)}
+@media(max-width:700px){#about{padding-inline:16px}}
+</style>
+<div id="about">
+<section class="k"><h1>Free custom name keychain STL generator</h1><p>Type a name, pick one of nine keychain designs and download an STL file ready for 3D printing. There is nothing to install and no sign-up.</p><dl><div><dt>How do I print it?</dt><dd>Print it flat with the letters facing up. It needs no supports.</dd></div><div><dt>Can it have two colours?</dt><dd>Yes. Pause the print at the height shown under Colours and change the filament.</dd></div><div><dt>What size is it?</dt><dd>You choose the letter height, thickness and ring hole. The finished size in millimetres shows on the preview.</dd></div></dl></section>
 </div>
-<section id="about" style="display:block"><section><h2>Free 3D print generators that run in your browser</h2><p>BroDesigns makes STL files for 3D printing from your own name or photo. Make a custom name keychain in nine designs, a dual-name illusion that reads one name from the left and another from the right, or a lithophane with a matching frame or light box. Everything runs on your device: nothing to install, no sign-up, and your photos are never uploaded.</p></section></section>
-<style>footer{padding:28px;font-size:15px;line-height:1.8}footer a{color:inherit;font-weight:600;text-underline-offset:3px}</style>
-<footer>BroDesigns, custom 3D prints: <a href="keychain/">Name keychain</a> · <a href="dual-name-illusion/">Dual-name illusion</a> · <a href="lithophane/">Lithophane</a><br>Built by Bronin Cyriac. Also from Bro: <a href="https://www.brocompiler.com" target="_blank" rel="noopener">BroCompiler</a></footer>
-<script>window.BRO_PAGES={"#keychain":"keychain/","#dual-name":"dual-name-illusion/","#lithophane":"lithophane/"}</script>
-<script src="lib/clipper.js"></script>
-<script src="lib/earcut.min.js"></script>
-<script src="lib/opentype.min.js"></script>
-<script src="lib/three.min.js"></script>
-<script src="fonts.js"></script>
-<script src="studio.js"></script>
-<script src="keychain.js"></script>
-<script src="dual.js"></script>
-<script src="litho.js"></script>
-<script src="home.js"></script>
+<footer>BroDesigns, custom 3D prints: <a href="../keychain/">Name keychain</a> · <a href="../dual-name-illusion/">Dual-name illusion</a> · <a href="../lithophane/">Lithophane</a><br>Built by Bronin Cyriac. Also from Bro: <a href="https://www.brocompiler.com" target="_blank" rel="noopener">BroCompiler</a></footer>
+<script src="../lib/clipper.js"></script>
+<script src="../lib/earcut.min.js"></script>
+<script src="../lib/opentype.min.js"></script>
+<script src="../lib/three.min.js"></script>
+<script src="../fonts.js"></script>
+<script src="../studio.js"></script>
+<script src="../keychain.js"></script>
+<script src="../dual.js"></script>
+<script src="../litho.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), K = window.Keychain, D2 = window.DualName, LT = window.Litho, KEY = 'keychain-maker-1';
+const COLOURS = [['Indigo', '#2b2370'], ['Black', '#22222a'], ['White', '#f6f4ee'], ['Coral', '#ff5a3c'], ['Sky', '#2fa8e0'], ['Green', '#2fa35b'], ['Pink', '#f58ab8'], ['Yellow', '#ffd84a'], ['Grey', '#9a9da6'], ['Violet', '#5b3df5'], ['Lime', '#c9f03a']];
+const BLOCKY = ['anton', 'lilita', 'fredoka', 'baloo', 'righteous', 'bungee']; // capitals that stay readable from the side
+const SIZES = { name: [8, 24, 13, 'Letter height'], shape: [32, 70, 45, 'Width'] };
+const start = { mode: 'key', l: { shape: 'curved', crop: 'photo', size: 100, thin: 0.8, thick: 3, border: 3, zoom: 1, panX: 0, panY: 0, bright: 0, contrast: 0, invert: false, detail: 0.4, light: true, frame: 'none', fwidth: 8, fdepth: 18, cf: 3 }, d: { a: 'Aarav', b: 'Meera', font: 'anton', size: 25, base: 3, ring: false, hole: 4.5, c0: 2, c1: 3 }, name: 'Aarav', design: 'outline', font: 'lilita', c0: 9, c1: 2, sizes: { name: 13, shape: 45 }, base: 2.4, raise: 1.2, hole: 4.5 };
+const fonts = {};
+let st = structuredClone(start), model = null, cam = { v: 'tilt', yaw: -0.35, pitch: 0.75 }, timer = 0;
+
+const dual = () => st.mode === 'dual', lit = () => st.mode === 'litho', cur = () => dual() ? st.d : lit() ? st.l : st; // the product being edited
+const kind = () => K.DESIGNS.find(d => d.id === st.design).kind;
+const clean = () => st.name.trim().replace(/\s+/g, ' ');
+const opts = design => {
+  const k = K.DESIGNS.find(d => d.id === design).kind;
+  return { design, font: fonts[st.font], name: clean(), size: st.sizes[k], base: st.base, raise: st.raise, hole: st.hole };
+};
+// Which filament each layer is: engraved names show the lower layer through the cut.
+const paint = (design, n) => (design === 'engraved' ? [st.c1, st.c0] : [st.c0, st.c1, st.c0]).slice(0, n).map(i => COLOURS[i][1]);
+const svg = (m, design) => {
+  const c = paint(design, m.layers.length), b = m.box, p = 1;
+  return `<svg viewBox="${b.x0 - p} ${-b.y1 - p} ${b.w + 2 * p} ${b.h + 2 * p}" aria-hidden="true">${m.layers.map((l, i) => `<path fill-rule="evenodd" fill="${c[i]}" ${i ? '' : 'stroke="#8888" stroke-width=".35"'} d="${K.svgPath(l.p)}"/>`).join('')}</svg>`;
+};
+
+// ---------- 3D preview ----------
+let gl = null;
+try {
+  const T = THREE, r = new T.WebGLRenderer({ antialias: true, alpha: true });
+  r.setPixelRatio(Math.min(devicePixelRatio, 2)); const env = Studio.setup(T, r);
+  r.localClippingEnabled = true; r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
+  const scene = new T.Scene(), camera = new T.PerspectiveCamera(28, 1, 1, 2000), group = new T.Group(), sun = new T.DirectionalLight(0xffffff, 0.62);
+  scene.add(new T.HemisphereLight(0xffffff, 0xffffff, 0.12), sun, sun.target, group);
+  sun.castShadow = true; sun.shadow.radius = 7; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.05;
+  const fill = new T.DirectionalLight(0xffffff, 0.25); camera.add(fill); scene.add(camera);
+  const floor = new T.Mesh(new T.PlaneGeometry(1200, 1200), new T.ShadowMaterial({ opacity: 0.16 }));
+  floor.receiveShadow = true; floor.position.z = -0.02;
+  const grid = new T.GridHelper(600, 60, 0xa9c46e, 0xc6dd98); grid.rotation.x = Math.PI / 2; grid.position.z = -0.05;
+  grid.material.dispose(); grid.material = new T.LineBasicMaterial({ color: '#160b47', transparent: true, opacity: 0 });
+  const tip = new T.Mesh(new T.ConeGeometry(0.5, 1.1, 4), new T.MeshStandardMaterial({ color: '#ff5a3c', roughness: 0.4 })); tip.geometry.rotateX(-Math.PI / 2); tip.geometry.translate(0, 0, 0.6); tip.visible = false; scene.add(tip);
+  scene.add(floor);
+  $('view').append(r.domElement);
+  gl = { T, env, tip, plane: new T.Plane(new T.Vector3(0, 0, -1), 1e6), fill, r, scene, camera, group, sun, floor, grid };
+} catch (e) { gl = null; $('cam').hidden = true; }
+
+// The preview builds itself from the bed up, the way a printer would, when a product or design opens.
+let job = 0;
+function printIn() {
+  cancelAnimationFrame(job); if (!gl) return;
+  const { plane, tip } = gl, t0 = performance.now();
+  if (still.matches) { plane.constant = 1e6; tip.visible = false; return; }
+  const go = now => {
+    const t = Math.min(1, (now - t0) / 1300), m = model;
+    if (!m || t >= 1) { plane.constant = 1e6; tip.visible = false; frame(); return; }
+    const z = m.t * t, k = Math.max(m.w, m.t) * 0.085; plane.constant = z; tip.visible = true; tip.scale.setScalar(k);
+    tip.position.set(Math.sin(now / 80) * m.w * 0.42, Math.cos(now / 190) * m.h * 0.3, z); frame(); job = requestAnimationFrame(go);
+  };
+  plane.constant = 0; job = requestAnimationFrame(go);
+}
+let queued = false;
+function draw() { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; frame(); }); } }
+function frame() {
+  if (!gl || !model) return;
+  const { r, scene, camera, sun, floor, grid } = gl, W = $('view').clientWidth, H = $('view').clientHeight;
+  if (!W || !H) return;
+  r.setSize(W, H, false);
+  const two = !(st.mode === 'key'), glow = lit() && st.l.light, back = cam.pitch < 0 || glow, q = Math.cos(cam.pitch), mid = two ? model.t / 2 : 0;
+  camera.fov = two ? 13 : 28; gl.fill.intensity = lit() ? 0 : 0.12; sun.intensity = glow ? 0.1 : lit() ? 0.6 : 0.62;
+  floor.visible = !back;
+  const dir = [Math.sin(cam.yaw) * q, -Math.cos(cam.yaw) * q, Math.sin(cam.pitch)], right = [Math.cos(cam.yaw), Math.sin(cam.yaw), 0];
+  const up = [dir[1] * right[2] - dir[2] * right[1], dir[2] * right[0] - dir[0] * right[2], dir[0] * right[1] - dir[1] * right[0]];
+  const half = Math.tan(camera.fov * Math.PI / 360), pad = innerWidth > 860 ? 468 : 0, top = innerWidth > 860 ? 0 : 62, a = W / H, fit = (W - pad) / H, dot = (p, n) => p[0] * n[0] + p[1] * n[1] + p[2] * n[2];
+  let dist = 60; // far enough for every corner of the model to sit inside the frame
+  for (const x of [-1, 1]) for (const y of [-1, 1]) for (const z of [0, 1]) {
+    const p = [x * model.w / 2, y * model.h / 2, z * model.t - mid], near = dot(p, dir);
+    dist = Math.max(dist, near + Math.abs(dot(p, right)) / (half * fit * 0.82), near + Math.abs(dot(p, up)) / (half * (pad ? (lit() ? 0.62 : 0.5) : lit() ? 0.5 : 0.46)));
+  }
+  camera.setViewOffset(W, H, pad / 2, -top / 2, W, H);
+  camera.aspect = a; camera.far = dist * 4;
+  camera.position.set(dir[0] * dist, dir[1] * dist, dir[2] * dist + mid);
+  camera.up.set(...(Math.abs(q) < 0.05 ? up : [0, 0, 1]));
+  camera.lookAt(0, 0, mid); camera.updateProjectionMatrix();
+  const s = Math.max(model.w, model.h) * 0.75, sc = sun.shadow.camera;
+  sun.position.set(s * (dual() ? -0.3 : lit() ? -1.6 : -0.7), s * (two ? (Math.abs(cam.yaw) > 1.6 ? 1.1 : -1.1) : 0.8), (cam.pitch < 0 ? -1 : 1) * s * (lit() ? 0.5 : 1.6) + model.t);
+  sc.left = sc.bottom = -s; sc.right = sc.top = s; sc.near = 1; sc.far = s * 5; sc.updateProjectionMatrix();
+  r.render(scene, camera);
+}
+function show() {
+  if (!gl) { $('view').innerHTML = st.mode !== 'key' ? '' : svg(model, st.design); return; }
+  $('stage').classList.toggle('glow', lit() && st.l.light);
+  const { T, group } = gl, c = lit() ? ['#dedad2', '#dedad2', COLOURS[st.l.cf][1], COLOURS[st.l.cf][1]] : dual() ? [st.d.c0, st.d.c1].map(i => COLOURS[i][1]) : paint(st.design, model.layers.length);
+  for (const m of group.children) { m.geometry.dispose(); m.material.dispose(); }
+  group.clear();
+  model.parts.forEach((p, i) => {
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(p, 3)); g.computeVertexNormals();
+    const on = lit() && st.l.light && i < 2, dim = lit() && st.l.light && !on;
+    if (on && !i) g.setAttribute('color', new T.BufferAttribute(Studio.glow(model.glow), 3));
+    const m = new T.Mesh(g, on ? new T.MeshBasicMaterial(i ? { color: Studio.colour(T, '#3a2c22') } : { vertexColors: true }) : Studio.plastic(T, gl.env, c[i], { layer: lit() && i < 2 ? 0 : 0.2, light: dim ? 0.22 : 0.56 }));
+    m.material.clippingPlanes = [gl.plane]; m.material.clipShadows = true; m.material.side = T.DoubleSide; m.castShadow = m.receiveShadow = true; m.position.set(-model.box.cx, -model.box.cy, 0); group.add(m);
+  });
+  draw();
+}
+const VIEWS = { top: [0, Math.PI / 2], tilt: [-0.35, 0.75], back: [0.35, -0.8], left: [-Math.PI / 4, 0.12], front: [0, 0.42], right: [Math.PI / 4, 0.12], on: [-0.12, 0.06], off: [-0.3, 0.14], rear: [Math.PI - 0.4, 0.2] };
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+let swing = 0;
+const view = v => {
+  cancelAnimationFrame(swing); swing = 0;
+  if (v === 'swing') { // one sweep past both names, ending at the front
+    const t0 = performance.now();
+    const go = now => {
+      const t = (now - t0) / 7000;
+      if (t >= 1 || !dual()) return view(dual() ? 'front' : 'tilt');
+      const s = Math.sin(t * 2 * Math.PI), e = Math.sign(s) * Math.min(1, Math.abs(s) * 1.25);
+      cam = { v: 'swing', yaw: -e * Math.PI / 4, pitch: 0.42 - 0.3 * Math.abs(e) }; seen(); frame(); swing = requestAnimationFrame(go);
+    };
+    cam.v = 'swing'; marks(); swing = requestAnimationFrame(go); return;
+  }
+  if (v === 'on' || v === 'off' || v === 'rear') { const l = v === 'on'; if (l !== st.l.light) { st.l.light = l; if (model) show(); save(); } }
+  else $('stage').classList.remove('glow');
+  cam = { v, yaw: VIEWS[v][0], pitch: VIEWS[v][1] }; marks(); seen(); draw();
+};
+function seen() { // names the side you are looking from
+  const side = dual() && model && Math.abs(Math.abs(cam.yaw) - Math.PI / 4) < 0.22 ? (cam.yaw < 0 ? 0 : 1) : -1, p = $('seen');
+  const text = side < 0 ? '' : model.names[side]; if (p.dataset.t === text) return;
+  p.dataset.t = text; p.textContent = side < 0 ? '' : side ? 'From the right' : 'From the left';
+  if (text) p.append(Object.assign(document.createElement('b'), { textContent: text }));
+}
+let drag = null;
+$('view').addEventListener('pointerdown', e => { cancelAnimationFrame(swing); swing = 0; drag = [e.clientX, e.clientY]; $('view').setPointerCapture(e.pointerId); });
+$('view').addEventListener('pointermove', e => {
+  if (!drag) return;
+  cam.yaw -= (e.clientX - drag[0]) * 0.01; cam.pitch = Math.max(-1.5, Math.min(1.5, cam.pitch + (e.clientY - drag[1]) * 0.008));
+  drag = [e.clientX, e.clientY]; if (cam.v) { cam.v = ''; marks(); } seen(); draw();
+});
+for (const n of ['pointerup', 'pointercancel']) $('view').addEventListener(n, () => { drag = null; });
+const sizer = new ResizeObserver(draw); sizer.observe($('view'));
+
+// ---------- controls ----------
+$('designs').innerHTML = K.DESIGNS.map(d => `<button type="button" data-d="${d.id}"><span></span>${d.label}</button>`).join('');
+$('fonts').innerHTML = FONTS.map(f => `<button type="button" data-f="${f.id}" ${BLOCKY.includes(f.id) ? '' : 'class="k"'} style="font-family:'kc-${f.id}',Archivo,sans-serif">${f.label}</button>`).join('');
+for (const c of ['c0', 'c1', 'cf']) $(c).insertAdjacentHTML('beforeend', COLOURS.map(([n, h], i) => `<button type="button" data-i="${i}" aria-label="${n}" title="${n}"><i style="--c:${h}"></i></button>`).join(''));
+function marks() {
+  const on = (sel, f) => document.querySelectorAll(sel).forEach(b => b.setAttribute('aria-pressed', f(b)));
+  on('#designs button', b => b.dataset.d === st.design); on('#fonts button', b => b.dataset.f === cur().font);
+  on('#c0 button', b => +b.dataset.i === cur().c0); on('#c1 button', b => +b.dataset.i === cur().c1);
+  on('#cam button', b => b.dataset.v === cam.v); on('header button', b => b.dataset.m === st.mode);
+}
+function tint() { const c = COLOURS[lit() ? (st.l.frame === 'none' ? 4 : st.l.cf) : dual() ? st.d.c1 : st.c0]; Studio.theme(c[1]); }
+function controls() {
+  tint();
+  if (lit()) return lithoControls();
+  const two = dual(), c = cur(), [min, max, , label] = two ? [12, 50, 25, 'Letter height'] : SIZES[kind()], size = two ? c.size : st.sizes[kind()];
+  document.body.className = st.mode;
+  $('size').min = min; $('size').max = max; $('size').value = size; $('sizeL').textContent = label;
+  $('base').min = two ? 2 : 1.6; $('base').max = two ? 6 : 4;
+  $('raiseL').textContent = st.design === 'engraved' ? 'Name depth' : 'Raised height';
+  for (const k of two ? ['base', 'hole'] : ['base', 'raise', 'hole']) { $(k).value = c[k]; $(k + 'O').textContent = c[k].toFixed(1) + ' mm'; }
+  $('sizeO').textContent = size + ' mm'; $('ring').checked = st.d.ring; $('holeR').hidden = two && !st.d.ring; $('holeR').style.display = two && !st.d.ring ? 'none' : '';
+  marks();
+}
+function gallery() {
+  if (st.mode !== 'key' || !usable()) return;
+  for (const b of $('designs').children) { const d = b.dataset.d; b.firstChild.innerHTML = svg(K.build({ ...opts(d), size: SIZES[K.DESIGNS.find(x => x.id === d).kind][2] }), d); }
+}
+const usable = () => clean() && !K.missing(fonts[st.font], clean()).length;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const measure = () => { const f = n => n.toFixed(n < 10 ? 1 : 0); $('dims').innerHTML = `<b>${f(model.w)} × ${f(model.h)} × ${f(model.t)} mm</b>up to ${Math.max(1, Math.round(model.volume * 0.00124))} g in PLA`; };
+function updateDual() {
+  const d = st.d, bad = D2.bad(d.a + d.b), p = $('msg2');
+  $('said').textContent = ''; controls(); p.className = 'msg';
+  if (!D2.clean(d.a) || !D2.clean(d.b) || bad.length) {
+    model = null; $('get').disabled = true; p.className = 'msg bad';
+    p.textContent = bad.length ? `This design can’t use “${bad.slice(0, 3).join(' ')}”. Use English letters and numbers only.` : 'Type both names to make the illusion.';
+  } else {
+    model = D2.build({ ...d, font: fonts[d.font] }); $('get').disabled = false; measure();
+    const n = Math.abs(Array.from(D2.clean(d.a)).length - Array.from(D2.clean(d.b)).length);
+    p.textContent = n ? `One name is shorter, so ${n === 1 ? 'a heart fills' : n + ' hearts fill'} the gap. Names of equal length look best.` : 'Both names are the same length, which looks best.';
+    if (model.gaps.length) { p.className = 'msg bad'; p.textContent = `The letters ${model.gaps.join(', ')} don’t combine cleanly in this lettering. Try another one.`; }
+    else if (model.w > 220) { p.className = 'msg bad'; p.textContent = `This is ${Math.round(model.w)} mm long, more than a common 220 mm print bed. Reduce the letter height.`; }
+    $('swap').textContent = `For two colours on one nozzle, pause and change filament at ${d.base.toFixed(1)} mm.`;
+    show(); $('seen').dataset.t = '-'; seen();
+  }
+  clearTimeout(timer); timer = setTimeout(save, 180);
+}
+// ---------- lithophane ----------
+let pic = null, own = false, wait = 0, fresh = true;
+const PCT = v => (v > 0 ? '+' : '') + v, SHOWN = { zoom: v => v.toFixed(2) + '×', panX: PCT, panY: PCT, bright: PCT, contrast: PCT };
+function lithoControls() {
+  const l = st.l; document.body.className = 'litho';
+  $('size').min = 50; $('size').max = 200; $('size').value = l.size; $('sizeL').textContent = 'Width'; $('sizeO').textContent = l.size + ' mm';
+  for (const k of ['zoom', 'panX', 'panY', 'bright', 'contrast', 'thin', 'thick', 'border', 'fwidth', 'fdepth']) { $(k).value = l[k]; $(k + 'O').textContent = (SHOWN[k] || (v => v.toFixed(1) + ' mm'))(l[k]); }
+  $('invert').checked = l.invert;
+  const on = l.frame !== 'none'; $('frameOpts').hidden = $('more').hidden = !on; $('get').textContent = on ? 'Download picture STL' : 'Download STL';
+  for (const b of $('cf').querySelectorAll('button')) b.setAttribute('aria-pressed', +b.dataset.i === l.cf);
+  $('frameMsg').textContent = { none: 'Add a frame that fits this picture exactly.', open: 'Open at the back, so a window or a lamp behind it lights the picture.', box: 'Closed at the back, with a slot for a USB cable. Stick an LED strip inside.' }[l.frame];
+  for (const k of ['shape', 'crop', 'detail', 'frame']) for (const b of $(k).children) b.setAttribute('aria-pressed', b.dataset.o === String(l[k]));
+  marks();
+}
+function updateLitho() {
+  $('said').textContent = ''; controls(); clearTimeout(wait);
+  $('get').disabled = !pic;
+  if (!pic) return;
+  wait = setTimeout(() => { // the preview uses fewer points than the file
+    if (!lit()) return;
+    model = LT.build(pic, st.l, Math.max(st.l.detail, st.l.size / 240)); if (st.l.frame !== 'none') model = LT.assemble(model, st.l); measure(); show(); save(); if (fresh) { fresh = false; printIn(); }
+    const H = st.l.size / LT.ratio(st.l, pic), n = Math.min(300000, st.l.size * H / st.l.detail ** 2), p = $('msg3');
+    p.className = 'msg'; p.textContent = (own ? 'Your photo stays on this device.' : 'This is a sample picture. Your photo stays on this device.') + ` STL file about ${Math.max(1, Math.round(n * 1e-4))} MB.`;
+    if (st.l.frame !== 'none' && Math.max(model.w, model.t) > 220) { p.className = 'msg bad'; p.textContent = `The frame is ${Math.round(Math.max(model.w, model.t))} mm on its longest side, more than a common 220 mm print bed. Reduce the width.`; }
+    else if (H > 200) { p.className = 'msg bad'; p.textContent = `This is ${Math.round(H)} mm tall. Check that it fits your printer, or reduce the width.`; }
+  }, model ? 60 : 0);
+}
+function setPic(src, mine) {
+  const i = new Image();
+  i.onload = () => {
+    const k = Math.min(1, 1600 / Math.max(i.naturalWidth, i.naturalHeight)), c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(i.naturalWidth * k)); c.height = Math.max(1, Math.round(i.naturalHeight * k));
+    const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height);
+    pic = c; own = mine; if (src.startsWith('blob:')) URL.revokeObjectURL(src);
+    if (lit()) { fresh = true; updateLitho(); }
+  };
+  i.onerror = () => { $('msg3').className = 'msg bad'; $('msg3').textContent = 'This file could not be opened as a picture. Try a JPG or PNG.'; };
+  i.src = src;
+}
+const take = f => { if (!f) return; Object.assign(st.l, { zoom: 1, panX: 0, panY: 0, bright: 0, contrast: 0, invert: false }); setPic(URL.createObjectURL(f), true); };
+$('photo').addEventListener('change', e => { take(e.target.files[0]); e.target.value = ''; });
+for (const n of ['dragover', 'dragleave', 'drop']) document.addEventListener(n, e => { if (!lit()) return; e.preventDefault(); $('drop').classList.toggle('over', n === 'dragover'); if (n === 'drop') take(e.dataTransfer.files[0]); });
+for (const k of ['zoom', 'panX', 'panY', 'bright', 'contrast', 'thin', 'thick', 'border', 'fwidth', 'fdepth']) $(k).addEventListener('input', e => { st.l[k] = +e.target.value; update(); });
+$('cf').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.l.cf = +b.dataset.i; update(); } });
+for (const k of ['shape', 'crop', 'detail', 'frame']) $(k).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.l[k] = k === 'detail' ? +b.dataset.o : b.dataset.o;
+  if (k === 'frame' && st.l.frame !== 'none') { st.l.shape = 'flat'; st.l.fdepth = st.l.frame === 'box' ? 35 : 18; } // only a flat picture fits a frame
+  if (k === 'shape' && st.l.shape === 'curved') st.l.frame = 'none';
+  if (k === 'shape' || k === 'frame') fresh = true;
+  update(); } });
+$('invert').addEventListener('change', e => { st.l.invert = e.target.checked; update(); });
+
+function update(thumbs) {
+  if (st.mode === 'home') return;
+  if (lit()) return updateLitho();
+  if (dual()) return updateDual();
+  const name = clean(), gone = name ? K.missing(fonts[st.font], name) : [];
+  $('msg').className = 'msg'; $('said').textContent = '';
+  controls();
+  if (!usable()) {
+    model = null; $('get').disabled = true; $('msg').className = 'msg bad';
+    $('msg').textContent = name ? `This lettering has no “${gone.slice(0, 3).join(" ")}”. Use English letters, numbers and simple signs.` : 'Type a name to make the keychain.';
+  } else {
+    model = K.make(opts(st.design));
+    $('get').disabled = false;
+    measure();
+    $('msg').textContent = `${Array.from(st.name).length} of 16 characters`;
+    if (model.thin > 0.06) { $('msg').className = 'msg bad'; $('msg').textContent = 'Some strokes are thinner than a 0.4 mm nozzle prints. Make it larger or pick a bolder lettering.'; }
+    const z = model.layers.slice(1).map(l => l.z0.toFixed(1) + ' mm');
+    $('swap').textContent = `For two colours on one nozzle, pause and change filament at ${z.join(' and ')}.`;
+    show();
+  }
+  clearTimeout(timer);
+  timer = setTimeout(() => { if (thumbs) gallery(); save(); }, thumbs === 2 ? 0 : 180);
+}
+$('name').addEventListener('input', e => { st.name = e.target.value; update(1); });
+$('designs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { st.design = b.dataset.d; update(0); printIn(); } });
+$('fonts').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur().font = b.dataset.f; update(1); } });
+for (const c of ['c0', 'c1']) $(c).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur()[c] = +b.dataset.i; update(1); } });
+$('cam').addEventListener('click', e => { const b = e.target.closest('button'); if (b) view(b.dataset.v); });
+$('size').addEventListener('input', e => { if (dual() || lit()) cur().size = +e.target.value; else st.sizes[kind()] = +e.target.value; update(0); });
+for (const k of ['base', 'raise', 'hole']) $(k).addEventListener('input', e => { cur()[k] = +e.target.value; update(k === 'hole' ? 1 : 0); });
+for (const k of ['a', 'b']) $(k).addEventListener('input', e => { st.d[k] = e.target.value; update(); });
+$('swapn').addEventListener('click', () => { [st.d.a, st.d.b] = [st.d.b, st.d.a]; $('a').value = st.d.a; $('b').value = st.d.b; update(); });
+$('ring').addEventListener('change', e => { st.d.ring = e.target.checked; update(); });
+const HASH = { home: '#home', key: '#keychain', dual: '#dual-name', litho: '#lithophane' }, fromHash = () => Object.keys(HASH).find(m => HASH[m] === location.hash);
+function product(m, first) {
+  st.mode = m; model = null; fresh = true; $('seen').textContent = ''; $('seen').dataset.t = ''; scrollTo(0, 0);
+  if (m === 'home') { cancelAnimationFrame(swing); document.body.className = 'home'; marks(); dispatchEvent(new Event('bro:home')); return; }
+  update(first ? 2 : 1);
+  view(m === 'key' ? 'tilt' : m === 'litho' ? (st.l.light ? 'on' : 'off') : still.matches || !gl ? 'front' : 'swing');
+  if (m !== 'litho') printIn();
+}
+document.querySelector('header nav').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.m !== st.mode) { product(b.dataset.m); try { history.replaceState(null, '', HASH[b.dataset.m]); } catch (x) {} } });
+if (0) addEventListener('hashchange', () => { const m = fromHash(); if (m && m !== st.mode) product(m); });
+addEventListener('bro:set', e => { const d = e.detail; if (d.name) { st.name = d.name; $('name').value = d.name; } if (d.a) { st.d.a = d.a; $('a').value = d.a; } if (d.design) st.design = d.design; if (d.c0 !== undefined) { st.c0 = d.c0; st.c1 = d.c1; } });
+$('reset').addEventListener('click', () => { if (lit()) { for (const k of ['size', 'thin', 'thick', 'border', 'detail', 'fwidth']) st.l[k] = start.l[k]; return update(); } if (dual()) { Object.assign(st.d, { size: 25, base: 3, hole: 4.5 }); return update(); } Object.assign(st, { sizes: { ...start.sizes }, base: start.base, raise: start.raise, hole: start.hole }); update(1); });
+
+// ---------- download ----------
+// Inside claude.ai the viewer saves files through Claude; hosted anywhere else it is an ordinary download.
+let saver = null, asked = !window.claude?.use;
+if (!asked) window.claude.use('downloads').then(d => { saver = d; asked = true; }, () => { asked = true; });
+$('get').addEventListener('click', () => download());
+$('getF').addEventListener('click', () => download('front'));
+$('getB').addEventListener('click', () => download('back'));
+async function download(piece) {
+  if (!model || (lit() && !pic)) return;
+  const slug = s => s.trim().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'name';
+  const part = piece && LT.frame(st.l, st.l.size / LT.ratio(st.l, pic));
+  const filename = piece ? `lithophane-${piece === 'front' ? 'frame' : 'frame-back'}-${st.l.size}mm.stl` : lit() ? `lithophane-${st.l.shape}-${st.l.size}mm.stl` : dual() ? `${slug(st.d.a)}-${slug(st.d.b)}-dual-name.stl` : `${clean().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'name'}-${st.design}-keychain.stl`;
+  const data = new Blob([K.stl(piece ? part[piece] : lit() ? LT.build(pic, st.l, st.l.detail) : model)], { type: 'model/stl' });
+  if (!model.ok || (part && !part.ok)) { $('said').textContent = 'This shape did not close properly. Move the size slider one step and try again.'; return; }
+  try {
+    if (window.claude?.use) {
+      if (!asked) { $('said').textContent = 'Still connecting. Try again in a moment.'; return; }
+      if (!saver) { $('said').textContent = 'Saving files is not available in this view. Open the page signed in to Claude, in the same organisation as its owner.'; return; }
+      await saver.save({ filename, data });
+    } else {
+      const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(data), download: filename });
+      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }
+    try { window.goatcounter?.count?.({ path: 'download/' + (piece ? 'litho-' + piece : st.mode === 'key' ? 'keychain-' + st.design : st.mode === 'dual' ? 'dual-name' : 'lithophane-' + st.l.frame), title: filename, event: true }); } catch (x) {} // counts downloads on the hosted site
+    $('said').textContent = `${filename} is ready. ${piece ? 'Print it flat as it is laid out, with no supports.' : lit() ? 'Print it standing up in white PLA, 100% infill, with a brim.' : dual() ? 'Print it standing on its base, with supports turned on.' : 'Print it flat, letters up, no supports.'}`;
+  } catch (e) {
+    $('said').textContent = { declined: 'Download cancelled.', rate_limited: 'A download is already open. Finish it, then try again.', host_unavailable: 'This app cannot save files. Open the page in a browser.' }[e?.code] || 'The file could not be saved here. Try opening the page in a browser.';
+  }
+}
+
+// ---------- start ----------
+function boot(saved) {
+  let s = saved?.st;
+  if (!s) try { s = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  if (s && typeof s === 'object') {
+    const num = (v, a, b, d) => typeof v === 'number' && v >= a && v <= b ? v : d;
+    const d = s.d || {}, sd = start.d, str = (v, w) => typeof v === 'string' ? v.slice(0, 10) : w;
+    const l = s.l || {}, sl = start.l, one = (v, a, w) => a.includes(v) ? v : w;
+    st = { mode: one(s.mode, ['key', 'dual', 'litho'], 'key'), l: { shape: ['open', 'box'].includes(l.frame) ? 'flat' : one(l.shape, ['curved', 'flat'], sl.shape), frame: one(l.frame, ['none', 'open', 'box'], 'none'), fwidth: num(l.fwidth, 5, 20, 8), fdepth: num(l.fdepth, 14, 60, 18), cf: COLOURS[l.cf] ? l.cf : 3, crop: one(l.crop, ['photo', 'wide', 'tall', 'square'], sl.crop), detail: one(l.detail, [0.4, 0.25], 0.4), size: num(l.size, 50, 200, 100), thin: num(l.thin, 0.4, 1.6, 0.8), thick: num(l.thick, 2, 5, 3), border: num(l.border, 0, 8, 3), zoom: saved ? num(l.zoom, 1, 4, 1) : 1, panX: saved ? num(l.panX, -100, 100, 0) : 0, panY: saved ? num(l.panY, -100, 100, 0) : 0, bright: num(l.bright, -60, 60, 0), contrast: num(l.contrast, -50, 100, 0), invert: l.invert === true, light: l.light !== false }, d: { a: str(d.a, sd.a), b: str(d.b, sd.b), font: BLOCKY.includes(d.font) ? d.font : sd.font, size: num(d.size, 12, 50, 25), base: num(d.base, 2, 6, 3), ring: d.ring === true, hole: num(d.hole, 3, 7, 4.5), c0: COLOURS[d.c0] ? d.c0 : sd.c0, c1: COLOURS[d.c1] ? d.c1 : sd.c1 },
+      name: typeof s.name === 'string' ? s.name.slice(0, 16) : start.name, design: K.DESIGNS.some(d => d.id === s.design) ? s.design : start.design, font: fonts[s.font] ? s.font : start.font,
+      c0: COLOURS[s.c0] ? s.c0 : 9, c1: COLOURS[s.c1] ? s.c1 : 2, sizes: { name: num(s.sizes?.name, 8, 24, 13), shape: num(s.sizes?.shape, 32, 70, 45) },
+      base: num(s.base, 1.6, 4, 2.4), raise: num(s.raise, 0.6, 3, 1.2), hole: num(s.hole, 3, 7, 4.5) };
+  }
+  st.mode = document.documentElement.dataset.start || 'home';
+  setPic(typeof saved?.img === 'string' ? saved.img : LT.SAMPLE, !!saved?.img);
+  $('name').value = st.name; $('a').value = st.d.a; $('b').value = st.d.b; product(st.mode, true);
+}
+for (const f of FONTS) {
+  const b = Uint8Array.from(atob(f.data), c => c.charCodeAt(0)).buffer;
+  fonts[f.id] = opentype.parse(b);
+  new FontFace('kc-' + f.id, b).load().then(x => document.fonts.add(x), () => {});
+}
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({ st, img: own && pic ? pic.toDataURL('image/jpeg', 0.85) : undefined }));
+if (hot?.ready) hot.ready(boot); else boot(hot?.data);
+}
+</script>
 </body>
 </html>
